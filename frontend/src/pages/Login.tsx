@@ -17,7 +17,8 @@ export const Login: React.FC = () => {
       formData.append('username', email)
       formData.append('password', password)
 
-      const res = await fetch('http://localhost:8000/api/auth/login', {
+      const apiBase = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+      const res = await fetch(`${apiBase}/api/auth/login`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/x-www-form-urlencoded',

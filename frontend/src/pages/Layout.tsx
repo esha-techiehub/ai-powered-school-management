@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import { Link, NavLink, Outlet } from 'react-router-dom'
 
 const navItems = [
   { to: '/dashboard', label: 'Dashboard' },
@@ -8,8 +8,6 @@ const navItems = [
 ]
 
 export const Layout: React.FC = () => {
-  const location = useLocation()
-
   return (
     <div className="app-shell">
       <header className="topbar">
